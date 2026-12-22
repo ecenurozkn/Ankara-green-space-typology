@@ -1,0 +1,1 @@
+QGIS Project Name: ankara_green_space_topology_b10Print Layout Name: ankara_green_space_topology_layoutScale: 1:50,000Analysis CRS: EPSG:32636 | Display CRS: EPSG : 3857Data Source: OpenStreetMap (ODbL 1.0) and green_clusters.csv Join/Categorized symbology step
